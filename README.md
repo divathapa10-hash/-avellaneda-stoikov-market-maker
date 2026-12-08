@@ -93,3 +93,13 @@ the same trade-off as in simulation. The mean difference is only about 2 standar
 ## Next steps
 Trade-level data (e.g. Binance aggTrades) for realistic fills, fees, a wider γ grid, adverse selection measurement,
 more assets and longer periods.
+
+
+## Data
+- ADA 1-minute order book snapshots (April 7-19, 2021): Kaggle dataset "High Frequency Crypto Limit Order Book Data" by martinsn, https://www.kaggle.com/datasets/martinsn/high-frequency-crypto-limit-order-book-data
+- ADAUSDT trade data (December 2026): Binance public data, https://data.binance.vision (spot / daily / aggTrades / ADAUSDT)
+
+The data files are not included in this repository.
+
+## Author
+Diva Thapa Chhetri
